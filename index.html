@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Painel Pessoal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Painel Pessoal</h1>
+  </header>
+
+  <main class="grid">
+    <!-- Tarefas -->
+    <section class="card" aria-labelledby="tasks-title">
+      <h2 id="tasks-title">Tarefas</h2>
+      <form id="task-form" class="input-row">
+        <input type="text" id="task-input" placeholder="Nova tarefa..." autocomplete="off" required>
+        <button type="submit" class="btn btn-primary">Adicionar</button>
+      </form>
+      <ul id="task-list" class="list"></ul>
+      <p id="task-empty" class="empty-msg">Nenhuma tarefa por aqui.</p>
+    </section>
+
+    <!-- Notas -->
+    <section class="card" aria-labelledby="notes-title">
+      <h2 id="notes-title">Notas Rápidas</h2>
+      <textarea id="notes-area" placeholder="Escreva suas notas aqui..."></textarea>
+      <div class="notes-footer">
+        <span id="notes-status" class="notes-status">Salvo</span>
+        <button id="notes-clear" type="button" class="btn btn-danger">Limpar</button>
+      </div>
+    </section>
+
+    <!-- Links -->
+    <section class="card" aria-labelledby="links-title">
+      <h2 id="links-title">Links Úteis</h2>
+      <form id="link-form" class="input-row input-row-links">
+        <input type="text" id="link-name" placeholder="Nome do link" autocomplete="off" required>
+        <input type="text" id="link-url" placeholder="https://exemplo.com" autocomplete="off" required>
+        <button type="submit" class="btn btn-primary">Adicionar</button>
+      </form>
+      <ul id="link-list" class="list"></ul>
+      <p id="link-empty" class="empty-msg">Nenhum link cadastrado.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
